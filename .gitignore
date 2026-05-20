@@ -1,0 +1,6 @@
+data
+data_full
+data_full_test
+__pycache__
+*.gz
+*.DS_Store
